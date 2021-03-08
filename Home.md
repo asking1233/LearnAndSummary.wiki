@@ -10,6 +10,9 @@ public @interface Param {
 Type type = ((ParameterizedType) method.getGenericReturnType()).getActualTypeArguments()[0];
 param 参数的value可以通过
 String key = ((Param)(annotations[j])).value();
+在注解中想直接用Param("xxx")形式的话
+定义注解必须要：
+ String value() default ""。记住函数名一定会要是value
 
 
 

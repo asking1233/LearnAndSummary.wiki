@@ -14,5 +14,9 @@ String key = ((Param)(annotations[j])).value();
 定义注解必须要：
  String value() default ""。记住函数名一定会要是value
 
+2 android studio打包的时候 可以在BuildConfig 中动态插入静态变量。defaultConfig{buildConfigField("String", "APP_ENV", """\"$appEnvValue\"""")}
+
+
+
 
 

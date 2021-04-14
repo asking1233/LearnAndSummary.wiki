@@ -16,6 +16,9 @@ String key = ((Param)(annotations[j])).value();
 
 2 android studio打包的时候 可以在BuildConfig 中动态插入静态变量。defaultConfig{buildConfigField("String", "APP_ENV", """\"$appEnvValue\"""")}
 
+
+3 flutter 中saveLayer和clipPath会非常耗时，非常影响性能
+
 3       
 get 是纯幂等的操作，也就是说get 请求不会产生副作用，post 是一个非幂等炒作 会有副作用。如果把所有的get 都换成post 会导致cdn 请求失效，给web 服务器带来极大的压力
 

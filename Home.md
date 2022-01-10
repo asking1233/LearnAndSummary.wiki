@@ -22,6 +22,14 @@ String key = ((Param)(annotations[j])).value();
 3       
 get 是纯幂等的操作，也就是说get 请求不会产生副作用，post 是一个非幂等炒作 会有副作用。如果把所有的get 都换成post 会导致cdn 请求失效，给web 服务器带来极大的压力
 
+4 编译so的时候 如果需要依赖其他so，可以通过 add_library(hello SHARED IMPORTED) set_target_properties(hello PROPERTIES IMPORTED_LOCATION ${CMAKE_SOURCE_DIR}/${ANDROID_ABI}/libhello.so )的形式，手动引入。 target_link_libraries( # Specifies the target library.
+                       native-lib
+        hello
+                       # Links the target library to the log library
+                       # included in the NDK.
+                       ${log-lib} )
+
+
 
 
 

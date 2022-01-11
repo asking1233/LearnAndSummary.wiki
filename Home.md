@@ -29,6 +29,7 @@ get 是纯幂等的操作，也就是说get 请求不会产生副作用，post �
                        # included in the NDK.
                        ${log-lib} )
 
+5 getevent 可以获取用户操作屏幕的数据，可以用于用例回放。
 
 
 

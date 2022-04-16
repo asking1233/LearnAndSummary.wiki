@@ -38,7 +38,7 @@ get 是纯幂等的操作，也就是说get 请求不会产生副作用，post �
 8 cmake编译的时候，需要先include_directories。比如先include_directories(demo/jni)
   如果说要把一个文件下面所有的cpp用一个文件来表示，可以用
 file(GLOB_RECURSE SRC_DIR_LIST
-        "demo/*.cpp")
+        "demo/*.cpp"),然后再add_library(export_name,SHARE,${SRC_DIR_LIST})
 
 
 

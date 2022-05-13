@@ -40,5 +40,6 @@ get 是纯幂等的操作，也就是说get 请求不会产生副作用，post �
 file(GLOB_RECURSE SRC_DIR_LIST
         "demo/*.cpp"),然后再add_library(export_name,SHARE,${SRC_DIR_LIST})
 
+9 ln -sfn 可以用于指定软连接
 
 
